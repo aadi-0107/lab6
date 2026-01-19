@@ -1,0 +1,125 @@
+.box{
+   margin: 50px;
+   height: 100px;
+   width: 100px;
+   border-width: 5px;
+   border-color: black;
+   border-radius: 2px;
+   border-style:dotted;
+   padding: 40px; 
+   background-color: aquamarine;
+}
+.ball{
+    stroke: black;
+    stroke-width:1px;
+    animation-name: jump;
+    animation-duration: 2s;
+    animation-timing-function: ease-out;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+
+}
+@keyframes jump{
+    0%{
+        fill: aquamarine;
+        transform: translateY(0);
+        rx: 100px
+    }
+    50%{
+        rx:2px;
+        ry:2px;
+        fill: red
+    }
+    100%{
+        fill: brown;
+        transform: translateY(100px);
+        rx: 5px;
+        ry: 5px
+
+    }
+}
+
+.q2{
+    stroke: black;
+    stroke-width: 1px;
+    animation: move 2s ease-in infinite alternate-reverse;
+    transform-origin: center;
+    transform-box: fill-box;
+}
+
+@keyframes move{
+    0%{
+        transform: translateX(0) rotate(0);
+        fill:aquamarine
+    }
+    100%{
+        transform: translateX(100px) rotate(180deg);
+        fill: blue;
+    }
+}
+.q3{
+    stroke: black;
+    stroke-width: 1px;
+    animation: move 2s ease-in infinite alternate;
+    transform-origin: center;
+    transform-box: fill-box;
+}
+
+.q4{
+    stroke: black;
+    stroke-width:1px;
+    animation-name: mx;
+    animation-duration: 2s;
+    animation-timing-function: ease-out;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+
+}
+@keyframes mx{
+    from{
+        transform: translateX(0);
+    }
+    to{
+        transform: translateX(100px);
+    }
+}
+
+.q5{
+    stroke: black;
+    animation: multiple 4s ease-in-out infinite;
+    transform-origin: 10px 80px;
+    transform-box:fill-box
+}
+@keyframes multiple{
+    0%{
+        transform: translateX(0) rotate(0deg);
+        fill: aquamarine;
+        rx:10px;
+        ry:10px;
+        width:40px;
+        height:40px
+    }
+    50%{
+        transform: translateX(50px) rotate(180deg);
+        fill: green;
+        rx: 100px;
+        ry:100px;
+        width:40px;
+        height:40px
+    }
+    75%{
+        rx: 0px;
+        ry:0px;
+        width:100px;
+       
+    }
+    
+    100%{
+        transform: translateX(0) rotate(360deg);
+        fill: aquamarine;
+        rx:10px;
+        ry:10px;
+        width:40px;
+        height:40px
+    }
+}
